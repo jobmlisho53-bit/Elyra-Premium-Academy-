@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel — Elyra Premium Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 2rem 2rem;
+      text-align: center;
+    }
+    .quick-action {
+      transition: transform 0.3s ease;
+    }
+    .quick-action:hover {
+      transform: translateY(-5px);
+    }
+    .card {
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .graph-wrapper {
+      height: 200px;
+      background: #f8fafc;
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      color: #64748b;
+    }
+    .sms-card {
+      border-left: 4px solid #f59e0b;
+      transition: all 0.3s ease;
+    }
+    .sms-card:hover {
+      border-left-color: #fbbf24;
+      background-color: #fef3c7;
+    }
+    .content-item {
+      padding: 0.5rem;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.25rem;
+      margin-bottom: 0.5rem;
+      transition: background 0.2s ease;
+    }
+    .content-item:hover {
+      background-color: #e2e8f0;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-blue-800 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+      <nav>
+        <a href="../../home/" class="mx-2">Home</a>
+        <a href="../../about/" class="mx-2">About Us</a>
+        <a href="../../academics/" class="mx-2">Academics</a>
+        <a href="../../admissions/" class="mx-2">Admissions</a>
+        <a href="../../facilities/" class="mx-2">Facilities</a>
+        <a href="../../news/" class="mx-2">News & Events</a>
+        <a href="../../gallery/" class="mx-2">Gallery</a>
+        <a href="../../contact/" class="mx-2">Contact</a>
+        <a href="../../careers/" class="mx-2">Careers</a>
+        <a href="#" class="mx-2 font-bold underline">Admin Panel</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="text-3xl md:text-4xl font-bold mb-2">Welcome, Head of School</h2>
+    <p class="text-xl">Manage your school with precision — students, teachers, fees, timetable, and more.</p>
+  </section>
+
+  <!-- Quick Actions -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Quick Actions</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <!-- Manage Students -->
+        <div class="quick-action bg-white p-4 rounded-lg shadow text-center">
+          <div class="text-4xl mb-2">👥</div>
+          <h4 class="text-lg font-bold">Manage Students</h4>
+          <p class="text-sm mt-1">Add, edit, or delete student records</p>
+          <a href="#" class="mt-2 inline-block text-blue-600 hover:underline">View Students →</a>
+        </div>
+        <!-- Manage Teachers -->
+        <div class="quick-action bg-white p-4 rounded-lg shadow text-center">
+          <div class="text-4xl mb-2">👨‍🏫</div>
+          <h4 class="text-lg font-bold">Manage Teachers</h4>
+          <p class="text-sm mt-1">Assign classes, view performance</p>
+          <a href="#" class="mt-2 inline-block text-blue-600 hover:underline">View Teachers →</a>
+        </div>
+        <!-- Fees Management -->
+        <div class="quick-action bg-white p-4 rounded-lg shadow text-center">
+          <div class="text-4xl mb-2">💰</div>
+          <h4 class="text-lg font-bold">Fees Management</h4>
+          <p class="text-sm mt-1">Set fees, track payments, generate reports</p>
+          <a href="#" class="mt-2 inline-block text-blue-600 hover:underline">View Fees →</a>
+        </div>
+        <!-- Timetable Generator -->
+        <div class="quick-action bg-white p-4 rounded-lg shadow text-center">
+          <div class="text-4xl mb-2">📅</div>
+          <h4 class="text-lg font-bold">Timetable Generator</h4>
+          <p class="text-sm mt-1">Auto-generate timetable for all classes</p>
+          <a href="#" class="mt-2 inline-block text-blue-600 hover:underline">Generate Timetable →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Management -->
+  <section class="py-6 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Student Management</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Search Students</h4>
+        <div class="flex space-x-2 mb-4">
+          <input type="text" placeholder="Search by name or ID" class="flex-1 p-2 border rounded">
+          <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Search</button>
+        </div>
+        <div class="space-y-2">
+          <div class="content-item">
+            <strong>Sarah Mwangi</strong> | Grade 12 | Science Stream | Active
+            <div class="mt-1">
+              <a href="#" class="text-blue-600 hover:underline">Edit Profile</a> |
+              <a href="#" class="text-red-600 hover:underline">Delete</a>
+            </div>
+          </div>
+          <div class="content-item">
+            <strong>David Omondi</strong> | Grade 12 | Science Stream | Active
+            <div class="mt-1">
+              <a href="#" class="text-blue-600 hover:underline">Edit Profile</a> |
+              <a href="#" class="text-red-600 hover:underline">Delete</a>
+            </div>
+          </div>
+          <div class="content-item">
+            <strong>Amina Ali</strong> | Grade 12 | Science Stream | Active
+            <div class="mt-1">
+              <a href="#" class="text-blue-600 hover:underline">Edit Profile</a> |
+              <a href="#" class="text-red-600 hover:underline">Delete</a>
+            </div>
+          </div>
+        </div>
+        <div class="mt-4">
+          <button class="bg-green-600 text-white px-6 py-2 rounded hover:bg-green-700">Add New Student</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teacher Management -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Teacher Management</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Search Teachers</h4>
+        <div class="flex space-x-2 mb-4">
+          <input type="text" placeholder="Search by name or subject" class="flex-1 p-2 border rounded">
+          <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Search</button>
+        </div>
+        <div class="space-y-2">
+          <div class="content-item">
+            <strong>Mr. John Kimani</strong> | Mathematics | Grade 12 | Active
+            <div class="mt-1">
+              <a href="#" class="text-blue-600 hover:underline">Edit Profile</a> |
+              <a href="#" class="text-red-600 hover:underline">Delete</a>
+            </div>
+          </div>
+          <div class="content-item">
+            <strong>Dr. Amina Ali</strong> | Science | Grade 12 | Active
+            <div class="mt-1">
+              <a href="#" class="text-blue-600 hover:underline">Edit Profile</a> |
+              <a href="#" class="text-red-600 hover:underline">Delete</a>
+            </div>
+          </div>
+          <div class="content-item">
+            <strong>Ms. David Omondi</strong> | English | Grade 12 | Active
+            <div class="mt-1">
+              <a href="#" class="text-blue-600 hover:underline">Edit Profile</a> |
+              <a href="#" class="text-red-600 hover:underline">Delete</a>
+            </div>
+          </div>
+        </div>
+        <div class="mt-4">
+          <button class="bg-green-600 text-white px-6 py-2 rounded hover:bg-green-700">Add New Teacher</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fees Management -->
+  <section class="py-6 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Fees Management</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Set Fees</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Grade Level</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Grade</option>
+            <option value="pp1">PP1</option>
+            <option value="pp2">PP2</option>
+            <option value="grade1">Grade 1</option>
+            <option value="grade2">Grade 2</option>
+            <option value="grade3">Grade 3</option>
+            <option value="grade4">Grade 4</option>
+            <option value="grade5">Grade 5</option>
+            <option value="grade6">Grade 6</option>
+            <option value="grade7">Grade 7</option>
+            <option value="grade8">Grade 8</option>
+            <option value="grade9">Grade 9</option>
+            <option value="grade10">Grade 10</option>
+            <option value="grade11">Grade 11</option>
+            <option value="grade12">Grade 12</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Termly Fee (KES)</label>
+          <input type="number" class="w-full p-2 border rounded" placeholder="e.g., 20000">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Annual Fee (KES)</label>
+          <input type="number" class="w-full p-2 border rounded" placeholder="e.g., 60000">
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Set Fees</button>
+      </div>
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Payment Reports</h4>
+        <div class="space-y-2">
+          <div class="content-item">
+            <strong>Total Collected:</strong> KES 1,200,000
+          </div>
+          <div class="content-item">
+            <strong>Outstanding:</strong> KES 300,000
+          </div>
+          <div class="content-item">
+            <strong>Paid Students:</strong> 85%
+          </div>
+        </div>
+        <div class="mt-4">
+          <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Generate Report</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subjects & Class Creation -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Subjects & Class Creation</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Create Subject</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Subject Name</label>
+          <input type="text" class="w-full p-2 border rounded" placeholder="e.g., Mathematics">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Grade Level</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Grade</option>
+            <option value="pp1">PP1</option>
+            <option value="pp2">PP2</option>
+            <option value="grade1">Grade 1</option>
+            <option value="grade2">Grade 2</option>
+            <option value="grade3">Grade 3</option>
+            <option value="grade4">Grade 4</option>
+            <option value="grade5">Grade 5</option>
+            <option value="grade6">Grade 6</option>
+            <option value="grade7">Grade 7</option>
+            <option value="grade8">Grade 8</option>
+            <option value="grade9">Grade 9</option>
+            <option value="grade10">Grade 10</option>
+            <option value="grade11">Grade 11</option>
+            <option value="grade12">Grade 12</option>
+          </select>
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Create Subject</button>
+      </div>
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Create Class</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Class Name</label>
+          <input type="text" class="w-full p-2 border rounded" placeholder="e.g., Grade 12A">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Grade Level</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Grade</option>
+            <option value="pp1">PP1</option>
+            <option value="pp2">PP2</option>
+            <option value="grade1">Grade 1</option>
+            <option value="grade2">Grade 2</option>
+            <option value="grade3">Grade 3</option>
+            <option value="grade4">Grade 4</option>
+            <option value="grade5">Grade 5</option>
+            <option value="grade6">Grade 6</option>
+            <option value="grade7">Grade 7</option>
+            <option value="grade8">Grade 8</option>
+            <option value="grade9">Grade 9</option>
+            <option value="grade10">Grade 10</option>
+            <option value="grade11">Grade 11</option>
+            <option value="grade12">Grade 12</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Assign Teacher</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Teacher</option>
+            <option value="john_kimani">Mr. John Kimani (Mathematics)</option>
+            <option value="amina_ali">Dr. Amina Ali (Science)</option>
+            <option value="david_omondi">Ms. David Omondi (English)</option>
+          </select>
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Create Class</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timetable Generator -->
+  <section class="py-6 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Timetable Generator</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Generate Timetable</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Grade Level</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Grade</option>
+            <option value="pp1">PP1</option>
+            <option value="pp2">PP2</option>
+            <option value="grade1">Grade 1</option>
+            <option value="grade2">Grade 2</option>
+            <option value="grade3">Grade 3</option>
+            <option value="grade4">Grade 4</option>
+            <option value="grade5">Grade 5</option>
+            <option value="grade6">Grade 6</option>
+            <option value="grade7">Grade 7</option>
+            <option value="grade8">Grade 8</option>
+            <option value="grade9">Grade 9</option>
+            <option value="grade10">Grade 10</option>
+            <option value="grade11">Grade 11</option>
+            <option value="grade12">Grade 12</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Term</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Term</option>
+            <option value="term1">Term 1</option>
+            <option value="term2">Term 2</option>
+            <option value="term3">Term 3</option>
+          </select>
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Generate Timetable</button>
+      </div>
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Generated Timetable Preview</h4>
+        <table class="timetable">
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Mon</th>
+              <th>Tue</th>
+              <th>Wed</th>
+              <th>Thu</th>
+              <th>Fri</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>8:00–9:00</td>
+              <td>Math</td>
+              <td>Physics</td>
+              <td>Chemistry</td>
+              <td>Math</td>
+              <td>Physics</td>
+            </tr>
+            <tr>
+              <td>9:00–10:00</td>
+              <td>Biology</td>
+              <td>Chemistry</td>
+              <td>Math</td>
+              <td>Biology</td>
+              <td>Chemistry</td>
+            </tr>
+            <tr>
+              <td>10:00–11:00</td>
+              <td>English</td>
+              <td>Geography</td>
+              <td>History</td>
+              <td>English</td>
+              <td>Geography</td>
+            </tr>
+            <tr>
+              <td>11:00–12:00</td>
+              <td>Computer</td>
+              <td>Art</td>
+              <td>Music</td>
+              <td>Computer</td>
+              <td>Art</td>
+            </tr>
+            <tr>
+              <td>1:00–2:00</td>
+              <td>Free Period</td>
+              <td>Free Period</td>
+              <td>Free Period</td>
+              <td>Free Period</td>
+              <td>Free Period</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="mt-4">
+          <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Download PDF</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E-Learning Content Control -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">E-Learning Content Control</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Upload Video Lesson</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Subject</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Subject</option>
+            <option value="math">Mathematics</option>
+            <option value="science">Science</option>
+            <option value="english">English</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Topic</label>
+          <input type="text" class="w-full p-2 border rounded" placeholder="e.g., Calculus - Differentiation">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Upload Video (MP4 only)</label>
+          <input type="file" accept=".mp4" class="w-full p-2 border rounded">
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Upload Video</button>
+      </div>
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Upload Notes</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Subject</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Subject</option>
+            <option value="math">Mathematics</option>
+            <option value="science">Science</option>
+            <option value="english">English</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Topic</label>
+          <input type="text" class="w-full p-2 border rounded" placeholder="e.g., Photosynthesis">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Upload File (PDF only)</label>
+          <input type="file" accept=".pdf" class="w-full p-2 border rounded">
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Upload Notes</button>
+      </div>
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Create Quiz</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Subject</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Subject</option>
+            <option value="math">Mathematics</option>
+            <option value="science">Science</option>
+            <option value="english">English</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Topic</label>
+          <input type="text" class="w-full p-2 border rounded" placeholder="e.g., Algebra">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Number of Questions</label>
+          <input type="number" class="w-full p-2 border rounded" placeholder="e.g., 10">
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Create Quiz</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bulk SMS System -->
+  <section class="py-6 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Bulk SMS System</h3>
+      <div class="sms-card bg-white p-4 rounded-lg">
+        <h4 class="text-lg font-bold mb-2">Send Bulk SMS</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Recipient Group</label>
+          <select class="w-full p-2 border rounded">
+            <option value="">Select Group</option>
+            <option value="all_students">All Students</option>
+            <option value="grade12">Grade 12 Only</option>
+            <option value="parents">All Parents</option>
+            <option value="teachers">All Teachers</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Message</label>
+          <textarea class="w-full p-2 border rounded" rows="3" placeholder="Enter your message here..."></textarea>
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Send SMS</button>
+      </div>
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">SMS History</h4>
+        <div class="space-y-2">
+          <div class="content-item">
+            <strong>To:</strong> All Parents | <strong>Message:</strong> Term 3 fees due by Dec 20.
+          </div>
+          <div class="content-item">
+            <strong>To:</strong> Grade 12 | <strong>Message:</strong> KCSE exams begin Jan 10.
+          </div>
+          <div class="content-item">
+            <strong>To:</strong> All Teachers | <strong>Message:</strong> Staff meeting tomorrow at 8 AM.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Website Content Editor -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Website Content Editor</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Edit Homepage</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Hero Banner Text</label>
+          <input type="text" class="w-full p-2 border rounded" value="Quality Education — Anywhere. Anytime.">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Button 1 Text</label>
+          <input type="text" class="w-full p-2 border rounded" value="Apply Now">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Button 2 Text</label>
+          <input type="text" class="w-full p-2 border rounded" value="E-Library">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Highlights Section</label>
+          <textarea class="w-full p-2 border rounded" rows="3">Online learning, Modern facilities, Strong academics</textarea>
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Save Changes</button>
+      </div>
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Edit News & Events</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Add New Announcement</label>
+          <input type="text" class="w-full p-2 border rounded" placeholder="e.g., Term 3 Fees Due">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Message</label>
+          <textarea class="w-full p-2 border rounded" rows="3" placeholder="Enter announcement message here..."></textarea>
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Post Announcement</button>
+      </div>
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Edit Gallery</h4>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Upload Photo</label>
+          <input type="file" accept="image/*" class="w-full p-2 border rounded">
+        </div>
+        <div class="mb-4">
+          <label class="block mb-1 font-bold">Caption</label>
+          <input type="text" class="w-full p-2 border rounded" placeholder="e.g., Science Fair 2025">
+        </div>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Upload Photo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-4 mt-12">
+    <div class="container mx-auto text-center">
+      <p>© 2025 Elyra Premium Academy — Quality Education Anywhere. Anytime.</p>
+    </div>
+  </footer>
+</body>
+</html>

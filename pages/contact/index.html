@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us — Elyra Premium Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .contact-card {
+      transition: transform 0.3s ease;
+    }
+    .contact-card:hover {
+      transform: translateY(-5px);
+    }
+    .map-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 0.5rem;
+    }
+    .map-wrapper iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+
+<header class="bg-blue-800 text-white p-4">
+  <div class="container mx-auto flex justify-between items-center">
+    <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+    <nav>
+      <a href="../home/" class="mx-2">Home</a>
+      <a href="../about/" class="mx-2">About Us</a>
+      <a href="../academics/" class="mx-2">Academics</a>
+      <a href="../admissions/" class="mx-2">Admissions</a>
+      <a href="../facilities/" class="mx-2">Facilities</a>
+      <a href="../news/" class="mx-2">News</a>
+      <a href="../gallery/" class="mx-2">Gallery</a>
+      <a href="./" class="mx-2 font-bold underline">Contact</a>
+      <a href="../careers/" class="mx-2">Careers</a>
+      <a href="../login/" class="mx-2">Login</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h2 class="text-4xl md:text-5xl font-bold mb-4">Get in Touch</h2>
+  <p class="text-xl">Have questions? Reach out via phone, email, or our contact form.</p>
+</section>
+
+<section class="py-12 px-4 bg-white">
+  <div class="container mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-center">Send Us a Message</h3>
+    <div class="bg-white p-6 rounded-lg shadow">
+      <form>
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+
+          <div>
+            <label class="block mb-1 font-bold">Full Name</label>
+            <input type="text" required class="w-full p-2 border rounded">
+          </div>
+
+          <div>
+            <label class="block mb-1 font-bold">Email Address</label>
+            <input type="email" required class="w-full p-2 border rounded">
+          </div>
+
+          <div>
+            <label class="block mb-1 font-bold">Phone Number</label>
+            <input type="tel" required class="w-full p-2 border rounded" placeholder="+254 713 957 173">
+          </div>
+
+          <div>
+            <label class="block mb-1 font-bold">Subject</label>
+            <select required class="w-full p-2 border rounded">
+              <option value="">Select Subject</option>
+              <option value="admission">Admission Inquiry</option>
+              <option value="fees">Fee Information</option>
+              <option value="academic">Academic Support</option>
+              <option value="technical">Technical Issue</option>
+              <option value="general">General Question</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="mb-6">
+          <label class="block mb-1 font-bold">Your Message</label>
+          <textarea rows="5" required class="w-full p-2 border rounded"></textarea>
+        </div>
+
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 px-4 bg-gray-50">
+  <div class="container mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-center">Find Us</h3>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <div class="contact-card bg-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold mb-2">Our Address</h4>
+        <p><strong>Elyra Premium Academy</strong></p>
+        <p>123 Education Lane, Westlands</p>
+        <p>Nairobi, Kenya</p>
+        <p><strong>Postal:</strong> 00100</p>
+        <p><strong>Hours:</strong> Mon–Fri, 8am–5pm</p>
+      </div>
+
+      <div class="contact-card bg-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold mb-2">Location Map</h4>
+        <div class="map-wrapper">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!..."></iframe>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="py-12 px-4 bg-white">
+  <div class="container mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-center">Contact Info</h3>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="contact-card bg-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold mb-2">Phone</h4>
+        <p><strong>Admissions:</strong> +254 713 957 173</p>
+        <p><strong>General:</strong> +254 700 123 457</p>
+        <p><strong>Technical:</strong> +254 700 123 458</p>
+      </div>
+
+      <div class="contact-card bg-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold mb-2">Email</h4>
+        <p><strong>Admissions:</strong> admissions@elyra.ac.ke</p>
+        <p><strong>Support:</strong> support@elyra.ac.ke</p>
+        <p><strong>General:</strong> info@elyra.ac.ke</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="bg-blue-900 text-white p-4 text-center">
+  <p>&copy; 2025 Elyra Premium Academy — All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Parent Portal — Elyra Premium Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 2rem 2rem;
+      text-align: center;
+    }
+    .quick-action {
+      transition: transform 0.3s ease;
+    }
+    .quick-action:hover {
+      transform: translateY(-5px);
+    }
+    .card {
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .graph-wrapper {
+      height: 200px;
+      background: #f8fafc;
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      color: #64748b;
+    }
+    .attendance-card {
+      border-left: 4px solid #1d4ed8;
+      transition: all 0.3s ease;
+    }
+    .attendance-card:hover {
+      border-left-color: #3b82f6;
+      background-color: #f8fafc;
+    }
+    .behavior-card {
+      border-left: 4px solid #f59e0b;
+      transition: all 0.3s ease;
+    }
+    .behavior-card:hover {
+      border-left-color: #fbbf24;
+      background-color: #fef3c7;
+    }
+    .calendar-item {
+      padding: 0.5rem;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.25rem;
+      margin-bottom: 0.5rem;
+      transition: background 0.2s ease;
+    }
+    .calendar-item:hover {
+      background-color: #e2e8f0;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-blue-800 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+      <nav>
+        <a href="../../home/" class="mx-2">Home</a>
+        <a href="../../about/" class="mx-2">About Us</a>
+        <a href="../../academics/" class="mx-2">Academics</a>
+        <a href="../../admissions/" class="mx-2">Admissions</a>
+        <a href="../../facilities/" class="mx-2">Facilities</a>
+        <a href="../../news/" class="mx-2">News & Events</a>
+        <a href="../../gallery/" class="mx-2">Gallery</a>
+        <a href="../../contact/" class="mx-2">Contact</a>
+        <a href="../../careers/" class="mx-2">Careers</a>
+        <a href="#" class="mx-2 font-bold underline">Parent Portal</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="text-3xl md:text-4xl font-bold mb-2">Welcome, Mr. & Mrs. Mwangi</h2>
+    <p class="text-xl">Parent of Sarah Mwangi | Grade 12 | Science Stream</p>
+  </section>
+
+  <!-- Quick Actions -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Quick Actions</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <!-- Fees -->
+        <div class="quick-action bg-white p-4 rounded-lg shadow text-center">
+          <div class="text-4xl mb-2">💰</div>
+          <h4 class="text-lg font-bold">Fees Status</h4>
+          <p class="text-sm mt-1">View balance & make payments</p>
+          <a href="#" class="mt-2 inline-block text-blue-600 hover:underline">View Fees →</a>
+        </div>
+        <!-- Performance -->
+        <div class="quick-action bg-white p-4 rounded-lg shadow text-center">
+          <div class="text-4xl mb-2">📈</div>
+          <h4 class="text-lg font-bold">Performance</h4>
+          <p class="text-sm mt-1">See grades & progress graphs</p>
+          <a href="#" class="mt-2 inline-block text-blue-600 hover:underline">View Progress →</a>
+        </div>
+        <!-- Attendance -->
+        <div class="quick-action bg-white p-4 rounded-lg shadow text-center">
+          <div class="text-4xl mb-2">📅</div>
+          <h4 class="text-lg font-bold">Attendance</h4>
+          <p class="text-sm mt-1">Check weekly attendance %</p>
+          <a href="#" class="mt-2 inline-block text-blue-600 hover:underline">View Attendance →</a>
+        </div>
+        <!-- Chat -->
+        <div class="quick-action bg-white p-4 rounded-lg shadow text-center">
+          <div class="text-4xl mb-2">💬</div>
+          <h4 class="text-lg font-bold">Chat with Teachers</h4>
+          <p class="text-sm mt-1">Message teachers directly</p>
+          <a href="#" class="mt-2 inline-block text-blue-600 hover:underline">Start Chat →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fees Status -->
+  <section class="py-6 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Fees Status</h3>
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Balance -->
+        <div class="card bg-white p-4 rounded-lg shadow">
+          <h4 class="text-lg font-bold mb-2">Current Balance</h4>
+          <p class="mb-2"><strong>Total Due:</strong> KES 30,000</p>
+          <p class="mb-2"><strong>Paid:</strong> KES 15,000</p>
+          <p class="mb-2"><strong>Balance:</strong> <span class="text-red-600 font-bold">KES 15,000</span></p>
+          <p><strong>Due Date:</strong> December 20, 2025</p>
+        </div>
+        <!-- Payment History -->
+        <div class="card bg-white p-4 rounded-lg shadow">
+          <h4 class="text-lg font-bold mb-2">Payment History</h4>
+          <ul class="space-y-2">
+            <li>
+              <div class="flex justify-between">
+                <span>Term 2 Fees</span>
+                <span class="text-green-600">KES 15,000</span>
+              </div>
+              <span class="text-sm text-gray-500">Paid: Nov 10, 2025</span>
+            </li>
+            <li>
+              <div class="flex justify-between">
+                <span>Registration Fee</span>
+                <span class="text-green-600">KES 5,000</span>
+              </div>
+              <span class="text-sm text-gray-500">Paid: Aug 5, 2025</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-4">
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Pay Online Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performance Graphs -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Performance Graphs</h3>
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Math -->
+        <div class="card bg-white p-4 rounded-lg shadow">
+          <h4 class="text-lg font-bold mb-2">Mathematics</h4>
+          <div class="graph-wrapper">
+            📈 Math Performance Over Time (Mock Chart)
+          </div>
+          <p class="mt-2"><strong>Average:</strong> 85%</p>
+          <p><strong>Trend:</strong> Improving</p>
+        </div>
+        <!-- Science -->
+        <div class="card bg-white p-4 rounded-lg shadow">
+          <h4 class="text-lg font-bold mb-2">Science (Biology + Physics)</h4>
+          <div class="graph-wrapper">
+            📈 Science Performance Over Time (Mock Chart)
+          </div>
+          <p class="mt-2"><strong>Average:</strong> 78%</p>
+          <p><strong>Trend:</strong> Stable</p>
+        </div>
+        <!-- English -->
+        <div class="card bg-white p-4 rounded-lg shadow">
+          <h4 class="text-lg font-bold mb-2">English</h4>
+          <div class="graph-wrapper">
+            📈 English Performance Over Time (Mock Chart)
+          </div>
+          <p class="mt-2"><strong>Average:</strong> 92%</p>
+          <p><strong>Trend:</strong> Excellent</p>
+        </div>
+        <!-- Overall -->
+        <div class="card bg-white p-4 rounded-lg shadow">
+          <h4 class="text-lg font-bold mb-2">Overall Performance</h4>
+          <div class="graph-wrapper">
+            📊 Overall Grade Trend (Mock Chart)
+          </div>
+          <p class="mt-2"><strong>Current Rank:</strong> #3 in Class</p>
+          <p><strong>KCSE Prediction:</strong> A-</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Attendance & Behavior Reports -->
+  <section class="py-6 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Attendance -->
+        <div class="attendance-card bg-white p-4 rounded-lg">
+          <h4 class="text-lg font-bold mb-2">Weekly Attendance</h4>
+          <p class="mb-2"><strong>This Week:</strong> 95% (19/20 days)</p>
+          <p class="mb-2"><strong>Last Week:</strong> 100% (20/20 days)</p>
+          <p class="mb-2"><strong>Term Average:</strong> 98%</p>
+          <p><strong>Notes:</strong> Missed 1 day due to illness.</p>
+        </div>
+        <!-- Behavior -->
+        <div class="behavior-card bg-white p-4 rounded-lg">
+          <h4 class="text-lg font-bold mb-2">Behavior Report</h4>
+          <p class="mb-2"><strong>Teacher Comments:</strong> "Sarah is a diligent student who participates actively in class."</p>
+          <p class="mb-2"><strong>Discipline Incidents:</strong> 0</p>
+          <p class="mb-2"><strong>Positive Notes:</strong> 3 (for leadership in group work)</p>
+          <p><strong>Areas for Improvement:</strong> Time management during exams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Term Calendar -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Term Calendar</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="text-lg font-bold mb-2">Key Dates — Term 3, 2025</h4>
+        <div class="space-y-2">
+          <div class="calendar-item">
+            <strong>Dec 15, 2025</strong> — Parent-Teacher Meeting
+          </div>
+          <div class="calendar-item">
+            <strong>Jan 10, 2026</strong> — Science Fair & Exhibition
+          </div>
+          <div class="calendar-item">
+            <strong>Feb 28, 2026</strong> — Annual Sports Day
+          </div>
+          <div class="calendar-item">
+            <strong>Mar 5, 2026</strong> — Mid-Term Exams Begin
+          </div>
+          <div class="calendar-item">
+            <strong>Mar 20, 2026</strong> — KCPE Results Release (Grade 8)
+          </div>
+          <div class="calendar-item">
+            <strong>Apr 10, 2026</strong> — End of Term 3
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chat with Teachers -->
+  <section class="py-6 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">Chat with Teachers</h3>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <p class="mb-4">Send a direct message to your child’s teachers. They will respond within 24 hours.</p>
+        <div class="flex space-x-2 mb-4">
+          <select class="flex-1 p-2 border rounded">
+            <option value="">Select Teacher</option>
+            <option value="math_teacher">Mr. John Kimani (Mathematics)</option>
+            <option value="science_teacher">Dr. Amina Ali (Science)</option>
+            <option value="english_teacher">Ms. David Omondi (English)</option>
+          </select>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Start Chat</button>
+        </div>
+        <div class="bg-gray-50 p-4 rounded-lg mt-4">
+          <h4 class="text-lg font-bold mb-2">Recent Messages</h4>
+          <ul class="space-y-2">
+            <li>
+              <strong>You:</strong> Hi Mr. Kimani, can you explain the calculus homework?
+            </li>
+            <li>
+              <strong>Mr. Kimani:</strong> Sure! Let me know if you need a video explanation.
+            </li>
+            <li>
+              <strong>You:</strong> Thank you!
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Announcements -->
+  <section class="py-6 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold mb-4">School Announcements</h3>
+      <div class="space-y-4">
+        <div class="bg-blue-50 p-4 rounded-lg">
+          <h4 class="text-lg font-bold mb-2">Term 3 Fees Due</h4>
+          <p>All Term 3 fees are due by December 20, 2025. Late payments will incur a 5% penalty. Payment options: M-Pesa, Bank Transfer, or Cash at Office.</p>
+        </div>
+        <div class="bg-yellow-50 p-4 rounded-lg">
+          <h4 class="text-lg font-bold mb-2">School Holiday Notice</h4>
+          <p>The school will be closed from December 21, 2025 to January 5, 2026 for the holiday break. Classes resume on January 6, 2026.</p>
+        </div>
+        <div class="bg-green-50 p-4 rounded-lg">
+          <h4 class="text-lg font-bold mb-2">KCPE Results Release</h4>
+          <p>KCPE results for Grade 8 students will be released on December 5, 2025. Parents can access results via the parent portal or collect physical copies from the office.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-4 mt-12">
+    <div class="container mx-auto text-center">
+      <p>© 2025 Elyra Premium Academy — Quality Education Anywhere. Anytime.</p>
+    </div>
+  </footer>
+</body>
+</html>

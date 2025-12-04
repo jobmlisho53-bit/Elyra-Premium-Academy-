@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admissions — Elyra Premium Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .fee-card {
+      border-left: 4px solid #1d4ed8;
+      transition: all 0.3s ease;
+    }
+    .fee-card:hover {
+      border-left-color: #3b82f6;
+      background-color: #f8fafc;
+    }
+    .scholarship-card {
+      background: linear-gradient(135deg, #f59e0b, #fbbf24);
+      color: black;
+      transition: transform 0.3s ease;
+    }
+    .scholarship-card:hover {
+      transform: translateY(-5px);
+    }
+    .faq-item {
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .faq-item:hover {
+      background-color: #f8fafc;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-blue-800 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+      <nav>
+        <a href="../home/" class="mx-2">Home</a>
+        <a href="../about/" class="mx-2">About Us</a>
+        <a href="../academics/" class="mx-2">Academics</a>
+        <a href="./" class="mx-2 font-bold underline">Admissions</a>
+        <a href="../facilities/" class="mx-2">Facilities</a>
+        <a href="../news/" class="mx-2">News & Events</a>
+        <a href="../gallery/" class="mx-2">Gallery</a>
+        <a href="../contact/" class="mx-2">Contact</a>
+        <a href="../careers/" class="mx-2">Careers</a>
+        <a href="../login/" class="mx-2">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">Join Our Learning Community</h2>
+    <p class="text-xl mb-6">Enroll your child today and give them the gift of quality education — from PP1 to Grade 12.</p>
+    <div>
+      <a href="#apply-form" class="btn btn-primary">Apply Now</a>
+      <a href="#fees" class="btn btn-secondary">View Fees</a>
+    </div>
+  </section>
+
+  <!-- Admission Requirements -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Admission Requirements</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- PP1 -->
+        <div class="bg-blue-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">PP1 (Age 3–4)</h4>
+          <ul class="space-y-1">
+            <li>Birth certificate</li>
+            <li>Immunization card</li>
+            <li>Parent/guardian ID</li>
+            <li>2 passport photos</li>
+            <li>Completed application form</li>
+          </ul>
+        </div>
+        <!-- PP2 -->
+        <div class="bg-green-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">PP2 (Age 4–5)</h4>
+          <ul class="space-y-1">
+            <li>Birth certificate</li>
+            <li>Immunization card</li>
+            <li>Parent/guardian ID</li>
+            <li>2 passport photos</li>
+            <li>Completed application form</li>
+          </ul>
+        </div>
+        <!-- Grade 1-4 -->
+        <div class="bg-yellow-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Grades 1–4</h4>
+          <ul class="space-y-1">
+            <li>Birth certificate</li>
+            <li>Transfer letter (if applicable)</li>
+            <li>Report card from previous school</li>
+            <li>Parent/guardian ID</li>
+            <li>2 passport photos</li>
+            <li>Completed application form</li>
+          </ul>
+        </div>
+        <!-- Grade 5-8 -->
+        <div class="bg-purple-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Grades 5–8</h4>
+          <ul class="space-y-1">
+            <li>Birth certificate</li>
+            <li>Transfer letter</li>
+            <li>Report card (last 2 years)</li>
+            <li>Parent/guardian ID</li>
+            <li>2 passport photos</li>
+            <li>Completed application form</li>
+          </ul>
+        </div>
+        <!-- Grade 9-12 -->
+        <div class="bg-red-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Grades 9–12</h4>
+          <ul class="space-y-1">
+            <li>Birth certificate</li>
+            <li>Transfer letter</li>
+            <li>Report card (last 3 years)</li>
+            <li>KCPE certificate (Grade 9)</li>
+            <li>Parent/guardian ID</li>
+            <li>2 passport photos</li>
+            <li>Completed application form</li>
+          </ul>
+        </div>
+        <!-- General -->
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">General Requirements</h4>
+          <ul class="space-y-1">
+            <li>All documents must be original or certified copies</li>
+            <li>Interview may be required for Grades 9–12</li>
+            <li>Entrance test for new students (Grades 5–12)</li>
+            <li>Application fee: KES 500 (non-refundable)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fee Structure -->
+  <section id="fees" class="py-12 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Fee Structure</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- PP1 -->
+        <div class="fee-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">PP1</h4>
+          <p class="mb-2"><strong>Termly Fee:</strong> KES 15,000</p>
+          <p class="mb-2"><strong>Annual Fee:</strong> KES 45,000</p>
+          <p class="mb-2"><strong>Registration:</strong> KES 5,000 (one-time)</p>
+          <p><strong>Uniform:</strong> KES 3,000 (one-time)</p>
+        </div>
+        <!-- PP2 -->
+        <div class="fee-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">PP2</h4>
+          <p class="mb-2"><strong>Termly Fee:</strong> KES 16,000</p>
+          <p class="mb-2"><strong>Annual Fee:</strong> KES 48,000</p>
+          <p class="mb-2"><strong>Registration:</strong> KES 5,000 (one-time)</p>
+          <p><strong>Uniform:</strong> KES 3,000 (one-time)</p>
+        </div>
+        <!-- Grade 1-4 -->
+        <div class="fee-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Grades 1–4</h4>
+          <p class="mb-2"><strong>Termly Fee:</strong> KES 20,000</p>
+          <p class="mb-2"><strong>Annual Fee:</strong> KES 60,000</p>
+          <p class="mb-2"><strong>Registration:</strong> KES 5,000 (one-time)</p>
+          <p><strong>Uniform:</strong> KES 4,000 (one-time)</p>
+        </div>
+        <!-- Grade 5-8 -->
+        <div class="fee-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Grades 5–8</h4>
+          <p class="mb-2"><strong>Termly Fee:</strong> KES 25,000</p>
+          <p class="mb-2"><strong>Annual Fee:</strong> KES 75,000</p>
+          <p class="mb-2"><strong>Registration:</strong> KES 5,000 (one-time)</p>
+          <p><strong>Uniform:</strong> KES 5,000 (one-time)</p>
+        </div>
+        <!-- Grade 9-12 -->
+        <div class="fee-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Grades 9–12</h4>
+          <p class="mb-2"><strong>Termly Fee:</strong> KES 30,000</p>
+          <p class="mb-2"><strong>Annual Fee:</strong> KES 90,000</p>
+          <p class="mb-2"><strong>Registration:</strong> KES 5,000 (one-time)</p>
+          <p><strong>Uniform:</strong> KES 6,000 (one-time)</p>
+        </div>
+        <!-- Payment Options -->
+        <div class="fee-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Payment Options</h4>
+          <ul class="space-y-1">
+            <li>Bank Transfer: Equity Bank, Account #123456789</li>
+            <li>M-Pesa: Paybill 123456, Account: Student Name</li>
+            <li>Cash at School Office (Mon–Fri, 8am–4pm)</li>
+            <li>Installments available (max 3 per term)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scholarships -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Scholarships & Discounts</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Merit-Based -->
+        <div class="scholarship-card p-6 rounded-lg text-black">
+          <h4 class="text-xl font-bold mb-2">Merit-Based Scholarship</h4>
+          <p class="mb-2">Awarded to top 5% of students in entrance exams or KCPE.</p>
+          <p><strong>Discount:</strong> 25% – 100% tuition waiver</p>
+        </div>
+        <!-- Need-Based -->
+        <div class="scholarship-card p-6 rounded-lg text-black">
+          <h4 class="text-xl font-bold mb-2">Need-Based Scholarship</h4>
+          <p class="mb-2">For families with financial hardship (proof required).</p>
+          <p><strong>Discount:</strong> 10% – 50% tuition waiver</p>
+        </div>
+        <!-- Sibling Discount -->
+        <div class="scholarship-card p-6 rounded-lg text-black">
+          <h4 class="text-xl font-bold mb-2">Sibling Discount</h4>
+          <p class="mb-2">2nd child: 10% off, 3rd+ child: 15% off</p>
+          <p><strong>Applies to:</strong> All grades, same family</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Apply Online Form -->
+  <section id="apply-form" class="py-12 px-4 bg-blue-50">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Apply Online</h3>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <form id="admissionForm">
+          <div class="grid md:grid-cols-2 gap-6 mb-6">
+            <div>
+              <label class="block mb-1 font-bold">Student Full Name</label>
+              <input type="text" required class="w-full p-2 border rounded">
+            </div>
+            <div>
+              <label class="block mb-1 font-bold">Date of Birth</label>
+              <input type="date" required class="w-full p-2 border rounded">
+            </div>
+            <div>
+              <label class="block mb-1 font-bold">Grade Applying For</label>
+              <select required class="w-full p-2 border rounded">
+                <option value="">Select Grade</option>
+                <option value="pp1">PP1</option>
+                <option value="pp2">PP2</option>
+                <option value="grade1">Grade 1</option>
+                <option value="grade2">Grade 2</option>
+                <option value="grade3">Grade 3</option>
+                <option value="grade4">Grade 4</option>
+                <option value="grade5">Grade 5</option>
+                <option value="grade6">Grade 6</option>
+                <option value="grade7">Grade 7</option>
+                <option value="grade8">Grade 8</option>
+                <option value="grade9">Grade 9</option>
+                <option value="grade10">Grade 10</option>
+                <option value="grade11">Grade 11</option>
+                <option value="grade12">Grade 12</option>
+              </select>
+            </div>
+            <div>
+              <label class="block mb-1 font-bold">Parent/Guardian Name</label>
+              <input type="text" required class="w-full p-2 border rounded">
+            </div>
+            <div>
+              <label class="block mb-1 font-bold">Phone Number</label>
+              <input type="tel" required class="w-full p-2 border rounded">
+            </div>
+            <div>
+              <label class="block mb-1 font-bold">Email Address</label>
+              <input type="email" required class="w-full p-2 border rounded">
+            </div>
+          </div>
+          <div class="mb-6">
+            <label class="block mb-1 font-bold">Address</label>
+            <textarea required class="w-full p-2 border rounded" rows="3"></textarea>
+          </div>
+          <div class="mb-6">
+            <label class="block mb-1 font-bold">Previous School (if any)</label>
+            <input type="text" class="w-full p-2 border rounded">
+          </div>
+          <div class="mb-6">
+            <label class="block mb-1 font-bold">Reason for Choosing Elyra Premium Academy</label>
+            <textarea required class="w-full p-2 border rounded" rows="3"></textarea>
+          </div>
+          <div class="mb-6">
+            <label class="block mb-1 font-bold">I agree to the terms and conditions</label>
+            <input type="checkbox" required class="mr-2">
+            <span>By submitting this form, I confirm that all information provided is true and accurate.</span>
+          </div>
+          <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Frequently Asked Questions</h3>
+      <div class="space-y-4">
+        <div class="faq-item p-4 bg-gray-50 rounded-lg">
+          <h4 class="text-xl font-bold">When does the admission process start?</h4>
+          <p class="mt-2">Admissions open every January and August for new intakes. Applications are accepted year-round for mid-year entry.</p>
+        </div>
+        <div class="faq-item p-4 bg-gray-50 rounded-lg">
+          <h4 class="text-xl font-bold">Is there an entrance exam?</h4>
+          <p class="mt-2">Yes, for Grades 5–12. PP1–Grade 4 applicants undergo a simple interview and assessment.</p>
+        </div>
+        <div class="faq-item p-4 bg-gray-50 rounded-lg">
+          <h4 class="text-xl font-bold">Can I pay fees in installments?</h4>
+          <p class="mt-2">Yes, up to 3 installments per term. First installment must be paid before enrollment.</p>
+        </div>
+        <div class="faq-item p-4 bg-gray-50 rounded-lg">
+          <h4 class="text-xl font-bold">What if my child needs special support?</h4>
+          <p class="mt-2">We have a dedicated learning support team. Contact our admissions office for a personalized plan.</p>
+        </div>
+        <div class="faq-item p-4 bg-gray-50 rounded-lg">
+          <h4 class="text-xl font-bold">How long does it take to process an application?</h4>
+          <p class="mt-2">Applications are processed within 3–5 working days. You will receive an email with next steps.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-4 mt-12">
+    <div class="container mx-auto text-center">
+      <p>© 2025 Elyra Premium Academy — Quality Education Anywhere. Anytime.</p>
+    </div>
+  </footer>
+</body>
+</html>

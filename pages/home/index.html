@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elyra Premium Academy - Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 6rem 2rem;
+      text-align: center;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card {
+      transition: all 0.3s ease;
+    }
+    .reading-section {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+    iframe {
+      border: none;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+<!-- HEADER -->
+<header class="bg-blue-800 text-white p-4">
+  <div class="container mx-auto flex justify-between items-center">
+    <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+    <nav>
+      <a href="./" class="mx-2 font-bold underline">Home</a>
+      <a href="../about/" class="mx-2">About Us</a>
+      <a href="../academics/" class="mx-2">Academics</a>
+      <a href="../admissions/" class="mx-2">Admissions</a>
+      <a href="../facilities/" class="mx-2">Facilities</a>
+      <a href="../news/" class="mx-2">News</a>
+      <a href="../gallery/" class="mx-2">Gallery</a>
+      <a href="../contact/" class="mx-2">Contact</a>
+      <a href="../careers/" class="mx-2">Careers</a>
+      <a href="#" class="mx-2">Login</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h2 class="text-5xl font-bold mb-4">Welcome to Elyra Premium Academy</h2>
+  <p class="text-xl mb-6">Empowering students through knowledge, innovation, and virtual learning.</p>
+  <a href="../admissions/" class="bg-white text-blue-700 px-6 py-3 rounded font-bold hover:bg-gray-100">Apply Now</a>
+</section>
+
+<!-- VIRTUAL CLASS SECTION -->
+<section class="py-12 px-4 bg-gray-50">
+  <div class="container mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-center">Live & Virtual Classes</h3>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card bg-white p-6 rounded-lg shadow text-center">
+        <h4 class="text-xl font-bold mb-2">Live Classroom</h4>
+        <p class="mb-4">Join real-time interactive classes from anywhere in the world.</p>
+        <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Join Live</a>
+      </div>
+      <div class="card bg-white p-6 rounded-lg shadow text-center">
+        <h4 class="text-xl font-bold mb-2">Virtual Learning</h4>
+        <p class="mb-4">Access recorded sessions, assignments, and resources anytime.</p>
+        <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Start Learning</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- READING HUB -->
+<section class="py-12 px-4">
+  <div class="container mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-center">Reading & Resources</h3>
+    <div class="reading-section bg-white p-6 rounded-lg shadow space-y-4">
+      <div class="border-b pb-2">
+        <h4 class="font-bold">Mathematics - Algebra</h4>
+        <a href="#" class="text-blue-600 hover:underline">Download PDF</a>
+      </div>
+      <div class="border-b pb-2">
+        <h4 class="font-bold">Physics - Mechanics</h4>
+        <a href="#" class="text-blue-600 hover:underline">Download PDF</a>
+      </div>
+      <div class="border-b pb-2">
+        <h4 class="font-bold">Biology - Cell Structure</h4>
+        <a href="#" class="text-blue-600 hover:underline">Download PDF</a>
+      </div>
+      <div class="border-b pb-2">
+        <h4 class="font-bold">Chemistry - Organic Basics</h4>
+        <a href="#" class="text-blue-600 hover:underline">Download PDF</a>
+      </div>
+      <div class="border-b pb-2">
+        <h4 class="font-bold">English Literature - Poems</h4>
+        <a href="#" class="text-blue-600 hover:underline">Download PDF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS & ANNOUNCEMENTS -->
+<section class="py-12 px-4 bg-gray-50">
+  <div class="container mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-center">News & Announcements</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card bg-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold mb-2">Science Fair 2025</h4>
+        <p>Students showcase innovative projects and experiments. <a href="#" class="text-blue-600 hover:underline">Read more</a></p>
+      </div>
+      <div class="card bg-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold mb-2">Virtual Debate Competition</h4>
+        <p>Global online debate competition for secondary students. <a href="#" class="text-blue-600 hover:underline">Read more</a></p>
+      </div>
+      <div class="card bg-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold mb-2">Admissions Open</h4>
+        <p>Applications for 2026 are now open! <a href="../admissions/" class="text-blue-600 hover:underline">Apply Now</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED COURSES -->
+<section class="py-12 px-4">
+  <div class="container mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-center">Featured Courses</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card bg-white p-6 rounded-lg shadow text-center">
+        <h4 class="text-xl font-bold mb-2">Advanced Mathematics</h4>
+        <p>Master algebra, calculus, and problem-solving techniques.</p>
+      </div>
+      <div class="card bg-white p-6 rounded-lg shadow text-center">
+        <h4 class="text-xl font-bold mb-2">Computer Science</h4>
+        <p>Learn programming, AI basics, and web development skills.</p>
+      </div>
+      <div class="card bg-white p-6 rounded-lg shadow text-center">
+        <h4 class="text-xl font-bold mb-2">Entrepreneurship</h4>
+        <p>Develop business and leadership skills to succeed in the modern world.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-blue-800 text-white text-center py-6 mt-12">
+  <p>&copy; 2025 Elyra Premium Academy. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

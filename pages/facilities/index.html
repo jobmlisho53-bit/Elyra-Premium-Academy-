@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Facilities — Elyra Premium Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .facility-card {
+      transition: transform 0.3s ease;
+    }
+    .facility-card:hover {
+      transform: translateY(-5px);
+    }
+    .transport-card {
+      border-left: 4px solid #1d4ed8;
+      transition: all 0.3s ease;
+    }
+    .transport-card:hover {
+      border-left-color: #3b82f6;
+      background-color: #f8fafc;
+    }
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-blue-800 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+      <nav>
+        <a href="../home/" class="mx-2">Home</a>
+        <a href="../about/" class="mx-2">About Us</a>
+        <a href="../academics/" class="mx-2">Academics</a>
+        <a href="../admissions/" class="mx-2">Admissions</a>
+        <a href="./" class="mx-2 font-bold underline">Facilities</a>
+        <a href="../news/" class="mx-2">News & Events</a>
+        <a href="../gallery/" class="mx-2">Gallery</a>
+        <a href="../contact/" class="mx-2">Contact</a>
+        <a href="../careers/" class="mx-2">Careers</a>
+        <a href="../login/" class="mx-2">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">Our World-Class Facilities</h2>
+    <p class="text-xl mb-6">From modern hostels to cutting-edge labs and a fully digital library — we provide everything your child needs to learn, grow, and succeed.</p>
+  </section>
+
+  <!-- Hostels & Boarding -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Hostels & Boarding</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Boys’ Hostel</h4>
+          <ul class="space-y-1">
+            <li>Spacious rooms with 4–6 beds</li>
+            <li>24/7 security & CCTV monitoring</li>
+            <li>Hot water showers & laundry service</li>
+            <li>Nutritious meals (breakfast, lunch, dinner)</li>
+            <li>Study rooms with Wi-Fi & power outlets</li>
+          </ul>
+        </div>
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Girls’ Hostel</h4>
+          <ul class="space-y-1">
+            <li>Secure, single-gender environment</li>
+            <li>Comfortable bedding & personal lockers</li>
+            <li>On-site nurse & medical support</li>
+            <li>Recreation area with TV & games</li>
+            <li>Parental access via our portal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Science & Computer Labs -->
+  <section class="py-12 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Science & Computer Labs</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Science Lab -->
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Science Lab</h4>
+          <ul class="space-y-1">
+            <li>Equipped for Biology, Chemistry, Physics</li>
+            <li>Safety gear: goggles, gloves, fire extinguishers</li>
+            <li>Microscopes, Bunsen burners, test tubes</li>
+            <li>Teacher-led experiments weekly</li>
+            <li>Virtual lab simulations available</li>
+          </ul>
+        </div>
+        <!-- Computer Lab -->
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Computer Lab</h4>
+          <ul class="space-y-1">
+            <li>50+ high-speed desktops with Windows & Linux</li>
+            <li>Programming: Python, Java, Scratch</li>
+            <li>Graphic design & video editing software</li>
+            <li>Internet access with parental controls</li>
+            <li>AI coding workshops for Grades 9–12</li>
+          </ul>
+        </div>
+        <!-- Robotics Lab -->
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Robotics Lab</h4>
+          <ul class="space-y-1">
+            <li>LEGO Mindstorms, Arduino kits</li>
+            <li>Competitions & innovation challenges</li>
+            <li>STEM-focused curriculum</li>
+            <li>Weekly coding & building sessions</li>
+            <li>Access to online robotics courses</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Digital Library & Resource Center -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Digital Library & Resource Center</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Online Library Access</h4>
+          <ul class="space-y-1">
+            <li>10,000+ e-books, notes, past papers</li>
+            <li>Downloadable PDFs for offline reading</li>
+            <li>Audio books & science animations</li>
+            <li>Bookmark, highlight, take notes</li>
+            <li>Save progress across devices</li>
+          </ul>
+        </div>
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">AI Homework Helper</h4>
+          <ul class="space-y-1">
+            <li>Ask: “Explain photosynthesis” or “Solve this math problem”</li>
+            <li>Step-by-step solutions with explanations</li>
+            <li>Create personalized revision schedules</li>
+            <li>Available 24/7 on any device</li>
+            <li>Integrated with all subjects (PP1 to Grade 12)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transport System -->
+  <section id="transport" class="py-12 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Transport System</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Route 1 -->
+        <div class="transport-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Route 1: Westlands – Karen</h4>
+          <ul class="space-y-1">
+            <li>Pickup: 6:30 AM, Drop-off: 4:00 PM</li>
+            <li>Stops: Westlands, Lavington, Karen</li>
+            <li>GPS tracking via parent portal</li>
+            <li>Driver contact: +254 700 123 456</li>
+          </ul>
+        </div>
+        <!-- Route 2 -->
+        <div class="transport-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Route 2: CBD – Thika</h4>
+          <ul class="space-y-1">
+            <li>Pickup: 6:45 AM, Drop-off: 4:15 PM</li>
+            <li>Stops: CBD, Eastleigh, Thika</li>
+            <li>GPS tracking via parent portal</li>
+            <li>Driver contact: +254 700 123 457</li>
+          </ul>
+        </div>
+        <!-- Route 3 -->
+        <div class="transport-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Route 3: Nairobi South – Machakos</h4>
+          <ul class="space-y-1">
+            <li>Pickup: 6:30 AM, Drop-off: 4:00 PM</li>
+            <li>Stops: South C, Kitengela, Machakos</li>
+            <li>GPS tracking via parent portal</li>
+            <li>Driver contact: +254 700 123 458</li>
+          </ul>
+        </div>
+        <!-- Safety Features -->
+        <div class="transport-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Safety & Security</h4>
+          <ul class="space-y-1">
+            <li>Registered, vetted drivers</li>
+            <li>Seat belts on all buses</li>
+            <li>Emergency contact system</li>
+            <li>Real-time GPS tracking for parents</li>
+            <li>Parent notification when child boards/disembarks</li>
+          </ul>
+        </div>
+        <!-- Booking & Payment -->
+        <div class="transport-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Booking & Payment</h4>
+          <ul class="space-y-1">
+            <li>Monthly fee: KES 3,000 per route</li>
+            <li>Pay via M-Pesa or bank transfer</li>
+            <li>Book online through parent portal</li>
+            <li>Flexible pickup/drop-off points available</li>
+            <li>Discount for siblings (10%)</li>
+          </ul>
+        </div>
+        <!-- Virtual Tour -->
+        <div class="transport-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Virtual Bus Tour</h4>
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0&controls=1&showinfo=0" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <p class="mt-2 text-sm">Watch our bus interior and safety features.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sports & Recreation -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Sports & Recreation</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Sports Field -->
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Sports Field</h4>
+          <ul class="space-y-1">
+            <li>Football, rugby, athletics track</li>
+            <li>Coached by certified trainers</li>
+            <li>Inter-school competitions</li>
+            <li>After-school sports clubs</li>
+            <li>Annual sports day event</li>
+          </ul>
+        </div>
+        <!-- Gym & Fitness -->
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Gym & Fitness Center</h4>
+          <ul class="space-y-1">
+            <li>Weight training & cardio equipment</li>
+            <li>Yoga & aerobics classes</li>
+            <li>Personalized fitness plans</li>
+            <li>Open to students Grade 9+</li>
+            <li>Trained instructors on duty</li>
+          </ul>
+        </div>
+        <!-- Clubs & Societies -->
+        <div class="facility-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Clubs & Societies</h4>
+          <ul class="space-y-1">
+            <li>Debate Club, Science Club, Chess Club</li>
+            <li>Music, Drama, Art & Craft</li>
+            <li>Environmental & Tech Clubs</li>
+            <li>Leadership & Entrepreneurship</li>
+            <li>Weekly meetings & events</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Virtual Classroom Access -->
+  <section class="py-12 px-4 bg-blue-50">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-4">Access Our Virtual Classroom Anytime</h3>
+      <p class="text-xl mb-6">Even if you’re not on campus, you can join live classes, watch recordings, submit assignments, and chat with teachers — all from your phone, tablet, or computer.</p>
+      <div class="bg-white p-4 rounded-lg inline-block">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0&controls=1&showinfo=0" frameborder="0" allowfullscreen></iframe>
+        </div>
+        <p class="mt-2">Live Class Demo — Join a virtual lesson today!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-4 mt-12">
+    <div class="container mx-auto text-center">
+      <p>© 2025 Elyra Premium Academy — Quality Education Anywhere. Anytime.</p>
+    </div>
+  </footer>
+</body>
+</html>

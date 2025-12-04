@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login — Elyra Premium Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .login-card {
+      max-width: 400px;
+      margin: 0 auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .login-card:hover {
+      transform: translateY(-5px);
+    }
+    .role-selector {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+    .role-btn {
+      padding: 0.5rem 1rem;
+      border: 2px solid #e2e8f0;
+      border-radius: 0.25rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .role-btn.active {
+      background-color: #1d4ed8;
+      color: white;
+      border-color: #1d4ed8;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-blue-800 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+      <nav>
+        <a href="../home/" class="mx-2">Home</a>
+        <a href="../about/" class="mx-2">About Us</a>
+        <a href="../academics/" class="mx-2">Academics</a>
+        <a href="../admissions/" class="mx-2">Admissions</a>
+        <a href="../facilities/" class="mx-2">Facilities</a>
+        <a href="../news/" class="mx-2">News & Events</a>
+        <a href="../gallery/" class="mx-2">Gallery</a>
+        <a href="../contact/" class="mx-2">Contact</a>
+        <a href="../careers/" class="mx-2">Careers</a>
+        <a href="./" class="mx-2 font-bold underline">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">Welcome Back</h2>
+    <p class="text-xl mb-6">Log in to access your portal — Student, Parent, Teacher, or Admin.</p>
+  </section>
+
+  <!-- Login Form -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <div class="login-card">
+        <h3 class="text-2xl font-bold mb-6 text-center">Sign In</h3>
+        
+        <!-- Role Selector -->
+        <div class="role-selector">
+          <div class="role-btn active" id="student-role">Student</div>
+          <div class="role-btn" id="parent-role">Parent</div>
+          <div class="role-btn" id="teacher-role">Teacher</div>
+          <div class="role-btn" id="admin-role">Admin</div>
+        </div>
+
+        <!-- Login Form -->
+        <form id="loginForm">
+          <div class="mb-4">
+            <label class="block mb-1 font-bold">Email Address</label>
+            <input type="email" required class="w-full p-2 border rounded">
+          </div>
+          <div class="mb-4">
+            <label class="block mb-1 font-bold">Password</label>
+            <input type="password" required class="w-full p-2 border rounded">
+          </div>
+          <div class="mb-4">
+            <label class="block mb-1 font-bold">Remember Me</label>
+            <input type="checkbox" class="mr-2">
+          </div>
+          <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 w-full">Log In</button>
+        </form>
+
+        <div class="mt-4 text-center">
+          <a href="#" class="text-blue-600 hover:underline">Forgot Password?</a>
+        </div>
+
+        <div class="mt-6 text-center">
+          <p>Don’t have an account? <a href="../admissions/" class="text-blue-600 hover:underline">Apply Now</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-4 mt-12">
+    <div class="container mx-auto text-center">
+      <p>© 2025 Elyra Premium Academy — Quality Education Anywhere. Anytime.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple role selector toggle
+    document.querySelectorAll('.role-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.role-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    // Mock login form submission
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Login successful! Redirecting to your portal...');
+      // In real app, you'd redirect based on role
+      // window.location.href = '/pages/portals/student/';
+    });
+  </script>
+</body>
+</html>

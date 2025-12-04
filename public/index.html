@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elyra Premium Academy — Quality Education Anywhere</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      margin: 0.5rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    .btn-primary { background-color: #f59e0b; color: black; }
+    .btn-primary:hover { background-color: #fbbf24; }
+    .btn-secondary { background-color: #1d4ed8; color: white; }
+    .btn-secondary:hover { background-color: #3b82f6; }
+    .highlight-card, .testimonial-card, .event-card { transition: transform 0.3s ease; }
+    .highlight-card:hover, .testimonial-card:hover, .event-card:hover { transform: translateY(-5px); }
+    .testimonial-card { border-left: 4px solid #1d4ed8; padding-left: 1rem; }
+    .video-wrapper {
+      position: relative; padding-bottom: 56.25%; height: 0;
+      overflow: hidden; border-radius: 0.5rem; box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .video-wrapper iframe { position: absolute; top:0; left:0; width:100%; height:100%; border:none; }
+    .social-icon {
+      width: 40px; height: 40px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.3s ease;
+    }
+    .social-icon:hover { transform: scale(1.1); }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-blue-800 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+      <nav>
+        <a href="public/index.html" class="mx-2 font-bold underline">Home</a>
+        <a href="pages/about/" class="mx-2">About Us</a>
+        <a href="pages/academics/" class="mx-2">Academics</a>
+        <a href="pages/admissions/" class="mx-2">Admissions</a>
+        <a href="pages/facilities/" class="mx-2">Facilities</a>
+        <a href="pages/news/" class="mx-2">News & Events</a>
+        <a href="pages/gallery/" class="mx-2">Gallery</a>
+        <a href="pages/contact/" class="mx-2">Contact</a>
+        <a href="pages/careers/" class="mx-2">Careers</a>
+        <a href="pages/login/" class="mx-2">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="text-5xl md:text-6xl font-bold mb-4">Quality Education — Anywhere. Anytime.</h2>
+    <p class="text-xl mb-6">Join thousands of students learning online with our virtual classrooms, AI homework helper, and digital library.</p>
+    <div>
+      <a href="pages/admissions/" class="btn btn-primary">Apply Now</a>
+      <a href="pages/library/" class="btn btn-secondary">E-Library</a>
+      <a href="pages/portals/student/" class="btn btn-secondary">Virtual Classes</a>
+      <a href="pages/login/" class="btn btn-secondary">Login</a>
+    </div>
+  </section>
+
+  <!-- Highlights Section -->
+  <section class="py-12 px-4">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Why Choose Elyra?</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="highlight-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Online Learning</h4>
+          <p>Access lessons, notes, and exams anytime, anywhere — from your phone, tablet, or computer.</p>
+        </div>
+        <div class="highlight-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Modern Facilities</h4>
+          <p>Virtual labs, libraries, and classrooms designed for 21st-century learning — safe, secure, and engaging.</p>
+        </div>
+        <div class="highlight-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Strong Academics</h4>
+          <p>Curriculum aligned with national standards and global benchmarks — preparing students for KCPE, KCSE, and global universities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Events -->
+  <section class="py-12 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Upcoming Events</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="event-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Parent-Teacher Meeting</h4>
+          <p class="mb-2"><strong>Date:</strong> Dec 15, 2025</p>
+          <p class="mb-2"><strong>Time:</strong> 4:00 PM – 6:00 PM</p>
+          <p><strong>Venue:</strong> School Auditorium</p>
+        </div>
+        <div class="event-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Science Fair & Exhibition</h4>
+          <p class="mb-2"><strong>Date:</strong> Jan 10, 2026</p>
+          <p class="mb-2"><strong>Time:</strong> 9:00 AM – 3:00 PM</p>
+          <p><strong>Venue:</strong> Science Lab & Courtyard</p>
+        </div>
+        <div class="event-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Annual Sports Day</h4>
+          <p class="mb-2"><strong>Date:</strong> Feb 28, 2026</p>
+          <p class="mb-2"><strong>Time:</strong> 8:00 AM – 4:00 PM</p>
+          <p><strong>Venue:</strong> Main Sports Field</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">What Parents Say</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="testimonial-card bg-white p-6 rounded-lg">
+          <p class="mb-4">“Elyra Premium Academy has transformed my child’s learning experience. The online library and AI helper are game-changers!”</p>
+          <p class="font-bold">— Mrs. Mwangi, Parent of Grade 12 Student</p>
+        </div>
+        <div class="testimonial-card bg-white p-6 rounded-lg">
+          <p class="mb-4">“The virtual classes are so well-organized, and the teachers are always available for help. I feel confident about my child’s future.”</p>
+          <p class="font-bold">— Mr. Omondi, Parent of Grade 10 Student</p>
+        </div>
+        <div class="testimonial-card bg-white p-6 rounded-lg">
+          <p class="mb-4">“The school’s commitment to technology and innovation is unmatched. My child loves learning here!”</p>
+          <p class="font-bold">— Dr. Ali, Parent of Grade 8 Student</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Virtual Tour Video -->
+  <section class="py-12 px-4 bg-blue-50">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-4">Take a Virtual Tour</h3>
+      <p class="text-xl mb-6">Explore our classrooms, labs, hostels, and sports fields — all from your screen.</p>
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+      </div>
+      <p class="mt-4 text-sm">Click play to start the tour.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-6 mt-12">
+    <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+      <div>
+        <h4 class="text-xl font-bold">Elyra Premium Academy</h4>
+        <p>© 2025 Quality Education Anywhere. Anytime.</p>
+      </div>
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" class="social-icon bg-blue-600 text-white flex items-center justify-center"><span>FB</span></a>
+        <a href="#" class="social-icon bg-blue-400 text-white flex items-center justify-center"><span>TW</span></a>
+        <a href="#" class="social-icon bg-pink-600 text-white flex items-center justify-center"><span>IG</span></a>
+        <a href="#" class="social-icon bg-gray-700 text-white flex items-center justify-center"><span>LN</span></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

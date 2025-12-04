@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Academics — Elyra Premium Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1e40af, #1d4ed8);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .subject-card {
+      transition: transform 0.3s ease;
+    }
+    .subject-card:hover {
+      transform: translateY(-5px);
+    }
+    .dept-card {
+      border-left: 4px solid #1d4ed8;
+      transition: all 0.3s ease;
+    }
+    .dept-card:hover {
+      border-left-color: #3b82f6;
+      background-color: #f8fafc;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-blue-800 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Elyra Premium Academy</h1>
+      <nav>
+        <a href="../home/" class="mx-2">Home</a>
+        <a href="../about/" class="mx-2">About Us</a>
+        <a href="./" class="mx-2 font-bold underline">Academics</a>
+        <a href="../admissions/" class="mx-2">Admissions</a>
+        <a href="../facilities/" class="mx-2">Facilities</a>
+        <a href="../news/" class="mx-2">News & Events</a>
+        <a href="../gallery/" class="mx-2">Gallery</a>
+        <a href="../contact/" class="mx-2">Contact</a>
+        <a href="../careers/" class="mx-2">Careers</a>
+        <a href="../login/" class="mx-2">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Academic Excellence</h2>
+    <p class="text-xl mb-6">From PP1 to Grade 12 — we nurture every child’s potential with a structured, engaging, and future-ready curriculum.</p>
+  </section>
+
+  <!-- Curriculum Overview -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Curriculum Overview</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-blue-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Early Years (PP1 & PP2)</h4>
+          <p>Focused on play-based learning, social skills, foundational literacy and numeracy — preparing children for primary school with joy and confidence.</p>
+        </div>
+        <div class="bg-green-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Primary & Secondary (Grade 1–12)</h4>
+          <p>Aligned with CBC and international standards — emphasizing critical thinking, creativity, and real-world problem solving. Prepares students for KCPE, KCSE, and global universities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subjects by Level -->
+  <section class="py-12 px-4">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Subjects by Level</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- PP1 -->
+        <div class="subject-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">PP1</h4>
+          <ul class="space-y-1">
+            <li>Play & Movement</li>
+            <li>Story Time</li>
+            <li>Basic Shapes & Colors</li>
+            <li>Social Skills</li>
+            <li>Music & Rhymes</li>
+          </ul>
+        </div>
+        <!-- PP2 -->
+        <div class="subject-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">PP2</h4>
+          <ul class="space-y-1">
+            <li>Pre-Reading & Writing</li>
+            <li>Numbers 1–50</li>
+            <li>My Body & Environment</li>
+            <li>Art & Craft</li>
+            <li>Rhythm & Dance</li>
+          </ul>
+        </div>
+        <!-- Grade 1-4 -->
+        <div class="subject-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Grades 1–4</h4>
+          <ul class="space-y-1">
+            <li>Mathematics</li>
+            <li>English</li>
+            <li>Kiswahili</li>
+            <li>Science & Technology</li>
+            <li>Social Studies</li>
+            <li>CRE/Islamic</li>
+            <li>Environmental Activities</li>
+          </ul>
+        </div>
+        <!-- Grade 5-8 -->
+        <div class="subject-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Grades 5–8</h4>
+          <ul class="space-y-1">
+            <li>Mathematics</li>
+            <li>English</li>
+            <li>Kiswahili</li>
+            <li>Integrated Science</li>
+            <li>Social Studies</li>
+            <li>CRE/Islamic</li>
+            <li>Computer Studies</li>
+          </ul>
+        </div>
+        <!-- Grade 9-12 -->
+        <div class="subject-card bg-white p-6 rounded-lg shadow">
+          <h4 class="text-xl font-bold mb-2">Grades 9–12</h4>
+          <ul class="space-y-1">
+            <li>Mathematics</li>
+            <li>English</li>
+            <li>Kiswahili</li>
+            <li>Biology</li>
+            <li>Physics</li>
+            <li>Chemistry</li>
+            <li>Business Studies</li>
+            <li>Geography</li>
+            <li>History</li>
+            <li>Computer Science</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments -->
+  <section class="py-12 px-4 bg-gray-50">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Our Academic Departments</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="dept-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Early Years Department</h4>
+          <p>Specialized teachers, play-based curriculum, and nurturing environment for PP1 & PP2 learners.</p>
+        </div>
+        <div class="dept-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Primary Department</h4>
+          <p>Structured, engaging, and holistic education for Grades 1–4 — building strong foundations.</p>
+        </div>
+        <div class="dept-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Secondary Department</h4>
+          <p>Advanced curriculum, exam-focused, and university-prep for Grades 5–12 — including KCSE specialization.</p>
+        </div>
+        <div class="dept-card bg-white p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Creative & Technical Department</h4>
+          <p>Arts, Music, Drama, Agriculture, Home Science, Business Studies — developing practical and creative skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exam Preparation Zone -->
+  <section class="py-12 px-4 bg-white">
+    <div class="container mx-auto">
+      <h3 class="text-3xl font-bold mb-6 text-center">Exam Preparation Zone</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-blue-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">KCPE/KCSE Focus</h4>
+          <p>Targeted revision materials, past papers, and mock exams aligned with exam boards for Grades 4, 8, and 12.</p>
+        </div>
+        <div class="bg-yellow-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Past Papers Library</h4>
+          <p>Downloadable PDFs of last 10 years’ KCPE/KCSE papers with marking schemes — organized by grade and subject.</p>
+        </div>
+        <div class="bg-green-50 p-6 rounded-lg">
+          <h4 class="text-xl font-bold mb-2">Revision Guides</h4>
+          <p>Summarized notes, mind maps, and quick-reference sheets for all grades — from PP1 to Grade 12.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Helper Integration -->
+  <section class="py-12 px-4 bg-blue-50">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-4">Need Help With Any Subject?</h3>
+      <p class="text-xl mb-6">Ask our AI Homework Helper — it explains concepts, solves problems, and creates revision schedules for any grade level.</p>
+      <div class="bg-white p-4 rounded-lg inline-block">
+        <input type="text" placeholder="Ask our AI: e.g., 'Explain photosynthesis' or 'Help me with Grade 3 math'" class="p-2 w-full md:w-96 border rounded">
+        <button class="bg-blue-600 text-white px-4 py-2 mt-2 rounded">Ask AI</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white p-4 mt-12">
+    <div class="container mx-auto text-center">
+      <p>© 2025 Elyra Premium Academy — Quality Education Anywhere. Anytime.</p>
+    </div>
+  </footer>
+</body>
+</html>
